@@ -92,7 +92,8 @@ const Footer = () => {
         <div className="flex flex-col justify-between gap-x-12 gap-y-10 lg:flex-row">
           <div className="max-w-[297px] flex-1">
             <Link href={"/"} className="text-primary">
-              <LogoWhite className="max-sm:w-27" />
+                        <Image src="/images/trace.svg" alt="Logo" width={180} height={80} className="max-sm:w-24" />
+          
             </Link>
             <p className="mt-4 text-sm leading-5 tracking-sm text-gray-400">
               Empowering learners worldwide to master new skills and advance
